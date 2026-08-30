@@ -96,6 +96,10 @@ Categories included: Super, Sports, Muscle, SUVs, Sedans, Emergency, and Motorcy
 npm test
 ```
 
+## GTA V Enhanced (gen9) note
+
+Spawn-name hashing is identical on the FiveM GTA V Enhanced client, but the stream assets behind those names are not: Legacy YFT/YTD files never load on Enhanced and must be converted first. Field guide with the conversion pipeline and common failures: [FiveM Enhanced vehicles guide](https://fivemrides.com/fivem-enhanced-vehicles-guide/).
+
 ## License
 
 MIT - Copyright (c) 2026 [FiveMRides](https://fivemrides.com)
